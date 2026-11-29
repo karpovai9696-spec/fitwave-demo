@@ -1,9 +1,8 @@
 {
   "base": "https://vlnat-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://vlnat-78-138-138-218.run.pinggy-free.link",
-    "https://664ac73f8983b2db-78-138-138-218.serveousercontent.com"
+    "https://vlnat-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-11-29T21:12:14Z",
+  "updated": "2026-11-29T21:14:13Z",
   "source": "tunnels-watchdog"
 }
