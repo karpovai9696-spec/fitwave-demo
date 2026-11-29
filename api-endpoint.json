@@ -1,9 +1,8 @@
 {
   "base": "https://tonwm-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://tonwm-78-138-138-218.run.pinggy-free.link",
-    "https://696280d6d35be24e-78-138-138-218.serveousercontent.com"
+    "https://tonwm-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-11-29T06:46:14Z",
+  "updated": "2026-11-29T06:48:14Z",
   "source": "tunnels-watchdog"
 }
