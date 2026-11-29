@@ -1,9 +1,8 @@
 {
   "base": "https://qutui-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://qutui-78-138-138-218.run.pinggy-free.link",
-    "https://db95020504117c5d-78-138-138-218.serveousercontent.com"
+    "https://qutui-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-11-29T03:40:13Z",
+  "updated": "2026-11-29T03:42:13Z",
   "source": "tunnels-watchdog"
 }
