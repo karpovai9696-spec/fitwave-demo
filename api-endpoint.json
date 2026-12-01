@@ -1,9 +1,8 @@
 {
   "base": "https://rscwi-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rscwi-78-138-138-218.free.pinggy.net",
-    "https://206ef2362e15278f-78-138-138-218.serveousercontent.com"
+    "https://rscwi-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-01T13:44:14Z",
+  "updated": "2026-12-01T13:46:21Z",
   "source": "tunnels-watchdog"
 }
