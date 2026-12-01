@@ -1,8 +1,9 @@
 {
   "base": "https://ooszk-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ooszk-78-138-138-218.free.pinggy.net"
+    "https://ooszk-78-138-138-218.free.pinggy.net",
+    "https://381541ddeb1a18a7-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-01T04:08:21Z",
+  "updated": "2026-12-01T04:10:22Z",
   "source": "tunnels-watchdog"
 }
