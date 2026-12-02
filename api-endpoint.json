@@ -1,9 +1,8 @@
 {
   "base": "https://hrlsu-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://hrlsu-78-138-138-218.run.pinggy-free.link",
-    "https://67a0a727fa34f0d1-78-138-138-218.serveousercontent.com"
+    "https://hrlsu-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-02T07:02:14Z",
+  "updated": "2026-12-02T07:04:14Z",
   "source": "tunnels-watchdog"
 }
