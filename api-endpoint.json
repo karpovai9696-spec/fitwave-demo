@@ -1,8 +1,9 @@
 {
   "base": "https://zaleb-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://zaleb-78-138-138-218.run.pinggy-free.link"
+    "https://zaleb-78-138-138-218.run.pinggy-free.link",
+    "https://881252ef5d50f40e-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-02T06:24:56Z",
+  "updated": "2026-12-02T06:26:22Z",
   "source": "tunnels-watchdog"
 }
