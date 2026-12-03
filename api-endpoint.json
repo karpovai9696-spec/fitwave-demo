@@ -1,9 +1,8 @@
 {
-  "base": "https://zymtv-78-138-138-218.run.pinggy-free.link",
+  "base": "https://d995296af94740e8-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://zymtv-78-138-138-218.run.pinggy-free.link",
     "https://d995296af94740e8-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-03T12:30:14Z",
+  "updated": "2026-12-03T12:32:14Z",
   "source": "tunnels-watchdog"
 }
