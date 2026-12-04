@@ -1,9 +1,8 @@
 {
   "base": "https://eeomr-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://eeomr-78-138-138-218.free.pinggy.net",
-    "https://cbf19b4dd6a75b80-78-138-138-218.serveousercontent.com"
+    "https://eeomr-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-04T23:10:13Z",
+  "updated": "2026-12-04T23:12:13Z",
   "source": "tunnels-watchdog"
 }
