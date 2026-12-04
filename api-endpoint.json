@@ -1,8 +1,9 @@
 {
   "base": "https://tbvny-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://tbvny-78-138-138-218.free.pinggy.net"
+    "https://tbvny-78-138-138-218.free.pinggy.net",
+    "https://c7ed48a109a50b24-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-04T23:24:14Z",
+  "updated": "2026-12-04T23:26:24Z",
   "source": "tunnels-watchdog"
 }
