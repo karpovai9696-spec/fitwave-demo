@@ -1,9 +1,8 @@
 {
   "base": "https://zacmv-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://zacmv-78-138-138-218.run.pinggy-free.link",
-    "https://2a1615fa3bf6211c-78-138-138-218.serveousercontent.com"
+    "https://zacmv-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-04T05:56:13Z",
+  "updated": "2026-12-04T05:58:14Z",
   "source": "tunnels-watchdog"
 }
