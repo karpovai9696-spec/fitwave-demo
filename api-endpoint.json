@@ -1,9 +1,8 @@
 {
   "base": "https://zayob-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://zayob-78-138-138-218.free.pinggy.net",
-    "https://a3bb0ea7610ca23b-78-138-138-218.serveousercontent.com"
+    "https://zayob-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-05T02:18:14Z",
+  "updated": "2026-12-05T02:20:14Z",
   "source": "tunnels-watchdog"
 }
