@@ -1,9 +1,8 @@
 {
-  "base": "https://ngsnl-78-138-138-218.free.pinggy.net",
+  "base": "https://b66c0b4de6272ef6-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://ngsnl-78-138-138-218.free.pinggy.net",
     "https://b66c0b4de6272ef6-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-05T06:26:22Z",
+  "updated": "2026-12-05T06:28:14Z",
   "source": "tunnels-watchdog"
 }
