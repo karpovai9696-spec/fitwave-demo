@@ -1,8 +1,9 @@
 {
   "base": "https://zoumu-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://zoumu-78-138-138-218.run.pinggy-free.link"
+    "https://zoumu-78-138-138-218.run.pinggy-free.link",
+    "https://a27e368a3589d366-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-06T03:14:14Z",
+  "updated": "2026-12-06T03:16:21Z",
   "source": "tunnels-watchdog"
 }
