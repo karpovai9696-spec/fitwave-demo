@@ -1,9 +1,8 @@
 {
   "base": "https://yqmpo-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://yqmpo-78-138-138-218.free.pinggy.net",
-    "https://36fba49fc94d69c1-78-138-138-218.serveousercontent.com"
+    "https://yqmpo-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-06T13:00:14Z",
+  "updated": "2026-12-06T13:02:14Z",
   "source": "tunnels-watchdog"
 }
