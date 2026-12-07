@@ -1,8 +1,9 @@
 {
-  "base": "https://wttzm-78-138-138-218.free.pinggy.net",
+  "base": "https://bslev-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://wttzm-78-138-138-218.free.pinggy.net"
+    "https://bslev-78-138-138-218.run.pinggy-free.link",
+    "https://018f7884ff374dd2-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-07T19:06:13Z",
+  "updated": "2026-12-07T19:08:29Z",
   "source": "tunnels-watchdog"
 }
