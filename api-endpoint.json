@@ -1,8 +1,9 @@
 {
   "base": "https://pavdb-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://pavdb-78-138-138-218.free.pinggy.net"
+    "https://pavdb-78-138-138-218.free.pinggy.net",
+    "https://2320c2951eb1fb01-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-08T03:20:31Z",
+  "updated": "2026-12-08T03:22:21Z",
   "source": "tunnels-watchdog"
 }
