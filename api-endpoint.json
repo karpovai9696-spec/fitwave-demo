@@ -1,9 +1,8 @@
 {
   "base": "https://urjcp-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://urjcp-78-138-138-218.run.pinggy-free.link",
-    "https://ebffaaac1bcf6588-78-138-138-218.serveousercontent.com"
+    "https://urjcp-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-08T17:04:14Z",
+  "updated": "2026-12-08T17:06:15Z",
   "source": "tunnels-watchdog"
 }
