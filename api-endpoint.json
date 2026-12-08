@@ -1,8 +1,9 @@
 {
   "base": "https://zynif-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://zynif-78-138-138-218.free.pinggy.net"
+    "https://zynif-78-138-138-218.free.pinggy.net",
+    "https://5852ba8557a4010a-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-08T21:58:14Z",
+  "updated": "2026-12-08T22:00:22Z",
   "source": "tunnels-watchdog"
 }
