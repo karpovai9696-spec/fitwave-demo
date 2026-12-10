@@ -1,9 +1,9 @@
 {
-  "base": "https://sovtt-78-138-138-218.run.pinggy-free.link",
+  "base": "https://ccsbo-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://sovtt-78-138-138-218.run.pinggy-free.link",
-    "https://b9ff88a749c95502-78-138-138-218.serveousercontent.com"
+    "https://ccsbo-78-138-138-218.free.pinggy.net",
+    "https://e305e9773e8e1416-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-10T00:00:13Z",
+  "updated": "2026-12-10T00:02:30Z",
   "source": "tunnels-watchdog"
 }
