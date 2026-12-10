@@ -1,9 +1,8 @@
 {
   "base": "https://ufsmb-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ufsmb-78-138-138-218.free.pinggy.net",
-    "https://8fa1e8a9dda6aa61-78-138-138-218.serveousercontent.com"
+    "https://ufsmb-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-10T03:30:13Z",
+  "updated": "2026-12-10T03:32:13Z",
   "source": "tunnels-watchdog"
 }
