@@ -1,8 +1,9 @@
 {
-  "base": "https://glqiq-78-138-138-218.run.pinggy-free.link",
+  "base": "https://vqyrc-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://glqiq-78-138-138-218.run.pinggy-free.link"
+    "https://vqyrc-78-138-138-218.run.pinggy-free.link",
+    "https://cfa267cdf0343d77-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-10T22:50:13Z",
+  "updated": "2026-12-10T22:52:30Z",
   "source": "tunnels-watchdog"
 }
