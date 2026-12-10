@@ -1,9 +1,8 @@
 {
   "base": "https://fryas-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://fryas-78-138-138-218.free.pinggy.net",
-    "https://f56ff8e010398559-78-138-138-218.serveousercontent.com"
+    "https://fryas-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-10T18:24:14Z",
+  "updated": "2026-12-10T18:26:13Z",
   "source": "tunnels-watchdog"
 }
