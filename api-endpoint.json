@@ -1,8 +1,9 @@
 {
   "base": "https://ralgp-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://ralgp-78-138-138-218.run.pinggy-free.link"
+    "https://ralgp-78-138-138-218.run.pinggy-free.link",
+    "https://b6e87b431f322c60-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-11T17:52:14Z",
+  "updated": "2026-12-11T17:54:22Z",
   "source": "tunnels-watchdog"
 }
