@@ -1,8 +1,9 @@
 {
   "base": "https://moyfa-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://moyfa-78-138-138-218.free.pinggy.net"
+    "https://moyfa-78-138-138-218.free.pinggy.net",
+    "https://2dbacfe73cf8f7d7-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-11T22:30:13Z",
+  "updated": "2026-12-11T22:32:21Z",
   "source": "tunnels-watchdog"
 }
