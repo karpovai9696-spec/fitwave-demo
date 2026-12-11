@@ -1,9 +1,8 @@
 {
   "base": "https://nypxw-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://nypxw-78-138-138-218.run.pinggy-free.link",
-    "https://6d9c87e55dfcc16a-78-138-138-218.serveousercontent.com"
+    "https://nypxw-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-11T03:34:12Z",
+  "updated": "2026-12-11T03:36:12Z",
   "source": "tunnels-watchdog"
 }
