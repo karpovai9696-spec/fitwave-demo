@@ -1,9 +1,8 @@
 {
   "base": "https://reunq-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://reunq-78-138-138-218.free.pinggy.net",
-    "https://c309cf063e6fe865-78-138-138-218.serveousercontent.com"
+    "https://reunq-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-11T23:04:14Z",
+  "updated": "2026-12-11T23:06:14Z",
   "source": "tunnels-watchdog"
 }
