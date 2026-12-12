@@ -1,8 +1,9 @@
 {
   "base": "https://ubscv-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://ubscv-78-138-138-218.run.pinggy-free.link"
+    "https://ubscv-78-138-138-218.run.pinggy-free.link",
+    "https://95c75765c6969f0a-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-12T08:56:13Z",
+  "updated": "2026-12-12T08:58:21Z",
   "source": "tunnels-watchdog"
 }
