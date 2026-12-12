@@ -1,8 +1,9 @@
 {
-  "base": "https://ngkgo-78-138-138-218.run.pinggy-free.link",
+  "base": "https://ydcsm-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://ngkgo-78-138-138-218.run.pinggy-free.link"
+    "https://ydcsm-78-138-138-218.run.pinggy-free.link",
+    "https://de0acd9c17f8e574-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-12T11:16:14Z",
+  "updated": "2026-12-12T11:18:30Z",
   "source": "tunnels-watchdog"
 }
