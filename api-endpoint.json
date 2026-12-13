@@ -1,8 +1,9 @@
 {
   "base": "https://qboku-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://qboku-78-138-138-218.run.pinggy-free.link"
+    "https://qboku-78-138-138-218.run.pinggy-free.link",
+    "https://15e170718fc4ab21-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-13T17:08:14Z",
+  "updated": "2026-12-13T17:10:23Z",
   "source": "tunnels-watchdog"
 }
