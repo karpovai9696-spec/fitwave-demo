@@ -1,8 +1,9 @@
 {
   "base": "https://sgmsu-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://sgmsu-78-138-138-218.run.pinggy-free.link"
+    "https://sgmsu-78-138-138-218.run.pinggy-free.link",
+    "https://40daa3ee623c4b4a-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-13T05:12:14Z",
+  "updated": "2026-12-13T05:14:22Z",
   "source": "tunnels-watchdog"
 }
