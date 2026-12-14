@@ -1,9 +1,8 @@
 {
-  "base": "https://hlcta-78-138-138-218.free.pinggy.net",
+  "base": "https://70e417ac9b57dd72-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://hlcta-78-138-138-218.free.pinggy.net",
-    "https://3c164a7cb6527ffe-78-138-138-218.serveousercontent.com"
+    "https://70e417ac9b57dd72-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-14T00:00:13Z",
+  "updated": "2026-12-14T00:02:22Z",
   "source": "tunnels-watchdog"
 }
