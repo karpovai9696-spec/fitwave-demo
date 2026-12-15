@@ -1,8 +1,9 @@
 {
   "base": "https://uumhs-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://uumhs-78-138-138-218.free.pinggy.net"
+    "https://uumhs-78-138-138-218.free.pinggy.net",
+    "https://a70d20b5c19140f5-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-15T12:58:13Z",
+  "updated": "2026-12-15T13:00:22Z",
   "source": "tunnels-watchdog"
 }
