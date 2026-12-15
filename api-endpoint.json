@@ -1,8 +1,9 @@
 {
   "base": "https://vfzpg-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://vfzpg-78-138-138-218.free.pinggy.net"
+    "https://vfzpg-78-138-138-218.free.pinggy.net",
+    "https://38f72f0018af9c11-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-15T01:20:13Z",
+  "updated": "2026-12-15T01:22:22Z",
   "source": "tunnels-watchdog"
 }
