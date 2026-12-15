@@ -1,9 +1,8 @@
 {
   "base": "https://oiobi-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://oiobi-78-138-138-218.free.pinggy.net",
-    "https://ee7427ae3e416c11-78-138-138-218.serveousercontent.com"
+    "https://oiobi-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-15T11:02:13Z",
+  "updated": "2026-12-15T11:04:13Z",
   "source": "tunnels-watchdog"
 }
