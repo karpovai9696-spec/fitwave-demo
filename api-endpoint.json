@@ -1,9 +1,8 @@
 {
   "base": "https://uhopv-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://uhopv-78-138-138-218.free.pinggy.net",
-    "https://defd0f4fe53c3a45-78-138-138-218.serveousercontent.com"
+    "https://uhopv-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-15T14:18:13Z",
+  "updated": "2026-12-15T14:20:13Z",
   "source": "tunnels-watchdog"
 }
