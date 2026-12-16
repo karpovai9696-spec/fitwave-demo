@@ -1,9 +1,8 @@
 {
-  "base": "https://rnicm-78-138-138-218.run.pinggy-free.link",
+  "base": "https://9a032dd62863bce9-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://rnicm-78-138-138-218.run.pinggy-free.link",
     "https://9a032dd62863bce9-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-16T04:28:13Z",
+  "updated": "2026-12-16T04:30:14Z",
   "source": "tunnels-watchdog"
 }
