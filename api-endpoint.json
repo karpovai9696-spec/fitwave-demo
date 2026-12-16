@@ -1,8 +1,9 @@
 {
-  "base": "https://seill-78-138-138-218.run.pinggy-free.link",
+  "base": "https://wsjwm-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://seill-78-138-138-218.run.pinggy-free.link"
+    "https://wsjwm-78-138-138-218.free.pinggy.net",
+    "https://b9a6918d17befa95-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-16T14:36:13Z",
+  "updated": "2026-12-16T14:38:29Z",
   "source": "tunnels-watchdog"
 }
