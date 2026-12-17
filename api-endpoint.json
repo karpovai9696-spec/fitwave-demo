@@ -1,8 +1,9 @@
 {
   "base": "https://cpvql-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://cpvql-78-138-138-218.free.pinggy.net"
+    "https://cpvql-78-138-138-218.free.pinggy.net",
+    "https://b729741fd2169f2c-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-17T22:04:14Z",
+  "updated": "2026-12-17T22:06:22Z",
   "source": "tunnels-watchdog"
 }
