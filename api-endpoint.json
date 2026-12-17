@@ -1,8 +1,9 @@
 {
   "base": "https://rweit-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rweit-78-138-138-218.free.pinggy.net"
+    "https://rweit-78-138-138-218.free.pinggy.net",
+    "https://02232c9c5be2886a-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-17T15:50:14Z",
+  "updated": "2026-12-17T15:52:22Z",
   "source": "tunnels-watchdog"
 }
