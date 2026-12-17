@@ -1,9 +1,8 @@
 {
   "base": "https://shago-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://shago-78-138-138-218.run.pinggy-free.link",
-    "https://7058d6788e5ada2d-78-138-138-218.serveousercontent.com"
+    "https://shago-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-17T09:54:29Z",
+  "updated": "2026-12-17T10:48:20Z",
   "source": "tunnels-watchdog"
 }
