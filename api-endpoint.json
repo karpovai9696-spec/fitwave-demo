@@ -1,8 +1,9 @@
 {
   "base": "https://ndgsp-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ndgsp-78-138-138-218.free.pinggy.net"
+    "https://ndgsp-78-138-138-218.free.pinggy.net",
+    "https://17f350d8fc618e32-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-17T18:44:15Z",
+  "updated": "2026-12-17T18:46:23Z",
   "source": "tunnels-watchdog"
 }
