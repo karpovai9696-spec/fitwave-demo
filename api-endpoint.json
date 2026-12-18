@@ -1,9 +1,8 @@
 {
   "base": "https://rkjpn-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://rkjpn-78-138-138-218.run.pinggy-free.link",
-    "https://beaecc70eb1239a2-78-138-138-218.serveousercontent.com"
+    "https://rkjpn-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-18T13:52:16Z",
+  "updated": "2026-12-18T13:54:14Z",
   "source": "tunnels-watchdog"
 }
