@@ -1,9 +1,8 @@
 {
-  "base": "https://xcmav-78-138-138-218.run.pinggy-free.link",
+  "base": "https://7456b82f7fb257e2-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://xcmav-78-138-138-218.run.pinggy-free.link",
     "https://7456b82f7fb257e2-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-18T08:20:14Z",
+  "updated": "2026-12-18T08:22:22Z",
   "source": "tunnels-watchdog"
 }
