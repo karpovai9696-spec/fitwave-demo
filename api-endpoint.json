@@ -1,9 +1,8 @@
 {
   "base": "https://tuqpa-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://tuqpa-78-138-138-218.run.pinggy-free.link",
-    "https://b095dc7557bc5eeb-78-138-138-218.serveousercontent.com"
+    "https://tuqpa-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2026-12-18T18:18:14Z",
+  "updated": "2026-12-18T18:20:16Z",
   "source": "tunnels-watchdog"
 }
