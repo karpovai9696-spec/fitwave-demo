@@ -1,9 +1,8 @@
 {
   "base": "https://wimew-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://wimew-78-138-138-218.free.pinggy.net",
-    "https://499a90f5fc553430-78-138-138-218.serveousercontent.com"
+    "https://wimew-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-19T03:06:14Z",
+  "updated": "2026-12-19T03:08:14Z",
   "source": "tunnels-watchdog"
 }
