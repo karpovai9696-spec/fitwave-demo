@@ -1,8 +1,9 @@
 {
   "base": "https://kvate-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://kvate-78-138-138-218.free.pinggy.net"
+    "https://kvate-78-138-138-218.free.pinggy.net",
+    "https://f20fc12e52853238-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-19T19:14:14Z",
+  "updated": "2026-12-19T19:16:24Z",
   "source": "tunnels-watchdog"
 }
