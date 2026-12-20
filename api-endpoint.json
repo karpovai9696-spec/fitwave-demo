@@ -1,8 +1,9 @@
 {
   "base": "https://wjanm-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://wjanm-78-138-138-218.free.pinggy.net"
+    "https://wjanm-78-138-138-218.free.pinggy.net",
+    "https://1ccbb806686382b2-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-20T08:08:14Z",
+  "updated": "2026-12-20T08:10:23Z",
   "source": "tunnels-watchdog"
 }
