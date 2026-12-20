@@ -1,9 +1,8 @@
 {
   "base": "https://ucdkd-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ucdkd-78-138-138-218.free.pinggy.net",
-    "https://73ed79bbb15d2c29-78-138-138-218.serveousercontent.com"
+    "https://ucdkd-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-20T01:20:14Z",
+  "updated": "2026-12-20T01:22:14Z",
   "source": "tunnels-watchdog"
 }
