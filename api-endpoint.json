@@ -1,8 +1,9 @@
 {
-  "base": "https://rysnc-78-138-138-218.free.pinggy.net",
+  "base": "https://ppoet-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rysnc-78-138-138-218.free.pinggy.net"
+    "https://ppoet-78-138-138-218.free.pinggy.net",
+    "https://4972a1ffd82d7d18-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-21T06:40:14Z",
+  "updated": "2026-12-21T06:42:30Z",
   "source": "tunnels-watchdog"
 }
