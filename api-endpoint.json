@@ -1,8 +1,9 @@
 {
   "base": "https://rfhva-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rfhva-78-138-138-218.free.pinggy.net"
+    "https://rfhva-78-138-138-218.free.pinggy.net",
+    "https://9789968dbeec9834-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-23T15:20:15Z",
+  "updated": "2026-12-23T15:22:24Z",
   "source": "tunnels-watchdog"
 }
