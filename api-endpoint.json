@@ -1,8 +1,9 @@
 {
-  "base": "https://225eefaad173725e-78-138-138-218.serveousercontent.com",
+  "base": "https://orosi-78-138-138-218.free.pinggy.net",
   "bases": [
+    "https://orosi-78-138-138-218.free.pinggy.net",
     "https://225eefaad173725e-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-23T18:16:22Z",
+  "updated": "2026-12-23T18:18:22Z",
   "source": "tunnels-watchdog"
 }
