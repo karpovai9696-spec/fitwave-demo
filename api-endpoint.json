@@ -1,8 +1,9 @@
 {
   "base": "https://lfnei-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://lfnei-78-138-138-218.free.pinggy.net"
+    "https://lfnei-78-138-138-218.free.pinggy.net",
+    "https://c5e6abf5be367841-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-23T11:58:14Z",
+  "updated": "2026-12-23T12:00:28Z",
   "source": "tunnels-watchdog"
 }
