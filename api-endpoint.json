@@ -1,8 +1,9 @@
 {
   "base": "https://mactu-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://mactu-78-138-138-218.run.pinggy-free.link"
+    "https://mactu-78-138-138-218.run.pinggy-free.link",
+    "https://ede9128b183fdbb7-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-24T01:36:14Z",
+  "updated": "2026-12-24T01:38:23Z",
   "source": "tunnels-watchdog"
 }
