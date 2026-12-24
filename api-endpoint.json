@@ -1,8 +1,9 @@
 {
   "base": "https://ofgmu-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ofgmu-78-138-138-218.free.pinggy.net"
+    "https://ofgmu-78-138-138-218.free.pinggy.net",
+    "https://b5d71fbd1fe72c82-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-24T19:50:15Z",
+  "updated": "2026-12-24T19:52:22Z",
   "source": "tunnels-watchdog"
 }
