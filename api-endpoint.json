@@ -1,8 +1,9 @@
 {
   "base": "https://ytieg-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ytieg-78-138-138-218.free.pinggy.net"
+    "https://ytieg-78-138-138-218.free.pinggy.net",
+    "https://469988bb4deda85c-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-24T07:48:14Z",
+  "updated": "2026-12-24T07:50:23Z",
   "source": "tunnels-watchdog"
 }
