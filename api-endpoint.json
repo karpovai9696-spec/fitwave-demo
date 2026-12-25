@@ -1,8 +1,9 @@
 {
   "base": "https://vcafa-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://vcafa-78-138-138-218.run.pinggy-free.link"
+    "https://vcafa-78-138-138-218.run.pinggy-free.link",
+    "https://8d6ae5b80450df8d-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-25T02:56:14Z",
+  "updated": "2026-12-25T02:58:23Z",
   "source": "tunnels-watchdog"
 }
