@@ -1,8 +1,9 @@
 {
   "base": "https://nkyet-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://nkyet-78-138-138-218.run.pinggy-free.link"
+    "https://nkyet-78-138-138-218.run.pinggy-free.link",
+    "https://51b6aa2df604ac89-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-26T09:10:14Z",
+  "updated": "2026-12-26T09:12:23Z",
   "source": "tunnels-watchdog"
 }
