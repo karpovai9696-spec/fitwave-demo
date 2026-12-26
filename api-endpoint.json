@@ -1,8 +1,9 @@
 {
   "base": "https://rtdbt-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rtdbt-78-138-138-218.free.pinggy.net"
+    "https://rtdbt-78-138-138-218.free.pinggy.net",
+    "https://53377c2bc5c73a28-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-26T06:36:14Z",
+  "updated": "2026-12-26T06:38:22Z",
   "source": "tunnels-watchdog"
 }
