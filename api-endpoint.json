@@ -1,8 +1,9 @@
 {
   "base": "https://sacuh-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://sacuh-78-138-138-218.free.pinggy.net"
+    "https://sacuh-78-138-138-218.free.pinggy.net",
+    "https://a882946658e30fa2-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-27T22:42:15Z",
+  "updated": "2026-12-27T22:44:23Z",
   "source": "tunnels-watchdog"
 }
