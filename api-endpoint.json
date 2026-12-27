@@ -1,8 +1,9 @@
 {
   "base": "https://nalbd-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://nalbd-78-138-138-218.free.pinggy.net"
+    "https://nalbd-78-138-138-218.free.pinggy.net",
+    "https://9c8a8933a6ca09eb-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-27T01:26:15Z",
+  "updated": "2026-12-27T01:28:23Z",
   "source": "tunnels-watchdog"
 }
