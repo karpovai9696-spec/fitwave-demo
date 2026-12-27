@@ -1,9 +1,8 @@
 {
   "base": "https://ncktr-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ncktr-78-138-138-218.free.pinggy.net",
-    "https://d3721d4790e70d28-78-138-138-218.serveousercontent.com"
+    "https://ncktr-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-27T06:02:15Z",
+  "updated": "2026-12-27T06:04:14Z",
   "source": "tunnels-watchdog"
 }
