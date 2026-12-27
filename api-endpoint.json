@@ -1,8 +1,9 @@
 {
   "base": "https://tekqt-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://tekqt-78-138-138-218.run.pinggy-free.link"
+    "https://tekqt-78-138-138-218.run.pinggy-free.link",
+    "https://53e5eb309b82f85e-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-27T03:34:14Z",
+  "updated": "2026-12-27T03:36:24Z",
   "source": "tunnels-watchdog"
 }
