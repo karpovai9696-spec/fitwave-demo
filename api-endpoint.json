@@ -1,9 +1,8 @@
 {
   "base": "https://rfnua-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rfnua-78-138-138-218.free.pinggy.net",
-    "https://e38a680efe9a1675-78-138-138-218.serveousercontent.com"
+    "https://rfnua-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-27T01:00:14Z",
+  "updated": "2026-12-27T01:02:14Z",
   "source": "tunnels-watchdog"
 }
