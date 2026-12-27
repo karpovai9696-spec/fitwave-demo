@@ -1,8 +1,9 @@
 {
   "base": "https://fcakt-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://fcakt-78-138-138-218.free.pinggy.net"
+    "https://fcakt-78-138-138-218.free.pinggy.net",
+    "https://b9bf80890caa386f-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-27T14:18:34Z",
+  "updated": "2026-12-27T14:20:24Z",
   "source": "tunnels-watchdog"
 }
