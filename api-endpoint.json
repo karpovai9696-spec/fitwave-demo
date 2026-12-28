@@ -1,9 +1,8 @@
 {
   "base": "https://zelpd-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://zelpd-78-138-138-218.free.pinggy.net",
-    "https://c658d27922a6012f-78-138-138-218.serveousercontent.com"
+    "https://zelpd-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-28T07:30:25Z",
+  "updated": "2026-12-28T07:32:33Z",
   "source": "tunnels-watchdog"
 }
