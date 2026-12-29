@@ -1,8 +1,9 @@
 {
-  "base": "https://kddel-78-138-138-218.free.pinggy.net",
+  "base": "https://ykcfx-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://kddel-78-138-138-218.free.pinggy.net"
+    "https://ykcfx-78-138-138-218.free.pinggy.net",
+    "https://c3dbd0cf57c713de-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-29T08:12:15Z",
+  "updated": "2026-12-29T08:14:30Z",
   "source": "tunnels-watchdog"
 }
