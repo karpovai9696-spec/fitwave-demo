@@ -1,9 +1,9 @@
 {
-  "base": "https://btcve-78-138-138-218.free.pinggy.net",
+  "base": "https://oheaw-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://btcve-78-138-138-218.free.pinggy.net",
+    "https://oheaw-78-138-138-218.free.pinggy.net",
     "https://3fe36ce5b747c0db-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-30T16:10:14Z",
+  "updated": "2026-12-30T16:12:23Z",
   "source": "tunnels-watchdog"
 }
