@@ -1,4 +1,4 @@
 /* Beta API endpoints. The primary URL is a fallback only: the frontend
    resolves the live endpoint at runtime from api-endpoint.json (published by
    the 227 watchdog) and probes /api/health before use. */
-window.FITWAVE_API_BASE = "https://821f4b21dce36ecc-78-138-138-218.serveousercontent.com";
+window.FITWAVE_API_BASE = "https://mtggo-78-138-138-218.run.pinggy-free.link";
