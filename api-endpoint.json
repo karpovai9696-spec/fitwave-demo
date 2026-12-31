@@ -1,9 +1,8 @@
 {
   "base": "https://vwtiu-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://vwtiu-78-138-138-218.free.pinggy.net",
-    "https://acfac15217f5ad3c-78-138-138-218.serveousercontent.com"
+    "https://vwtiu-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2026-12-31T04:02:14Z",
+  "updated": "2026-12-31T04:04:15Z",
   "source": "tunnels-watchdog"
 }
