@@ -1,8 +1,9 @@
 {
-  "base": "https://5541988355ed070f-78-138-138-218.serveousercontent.com",
+  "base": "https://gkauw-78-138-138-218.free.pinggy.net",
   "bases": [
+    "https://gkauw-78-138-138-218.free.pinggy.net",
     "https://5541988355ed070f-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-31T17:30:24Z",
+  "updated": "2026-12-31T17:32:23Z",
   "source": "tunnels-watchdog"
 }
