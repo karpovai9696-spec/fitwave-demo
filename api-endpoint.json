@@ -1,9 +1,8 @@
 {
-  "base": "https://ioaas-78-138-138-218.run.pinggy-free.link",
+  "base": "https://dfd8d9973d05c387-78-138-138-218.serveousercontent.com",
   "bases": [
-    "https://ioaas-78-138-138-218.run.pinggy-free.link",
     "https://dfd8d9973d05c387-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2026-12-31T12:12:14Z",
+  "updated": "2026-12-31T12:14:21Z",
   "source": "tunnels-watchdog"
 }
