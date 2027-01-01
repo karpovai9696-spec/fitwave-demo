@@ -1,9 +1,8 @@
 {
   "base": "https://yprvm-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://yprvm-78-138-138-218.run.pinggy-free.link",
-    "https://a1ff75bf834f4c08-78-138-138-218.serveousercontent.com"
+    "https://yprvm-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2027-01-01T00:42:14Z",
+  "updated": "2027-01-01T00:44:15Z",
   "source": "tunnels-watchdog"
 }
