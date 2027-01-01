@@ -1,8 +1,9 @@
 {
   "base": "https://uwcvh-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://uwcvh-78-138-138-218.run.pinggy-free.link"
+    "https://uwcvh-78-138-138-218.run.pinggy-free.link",
+    "https://a7866006e579d86e-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-01T13:24:15Z",
+  "updated": "2027-01-01T13:26:23Z",
   "source": "tunnels-watchdog"
 }
