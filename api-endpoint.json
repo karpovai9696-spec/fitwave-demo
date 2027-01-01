@@ -1,9 +1,8 @@
 {
   "base": "https://wsyoa-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://wsyoa-78-138-138-218.run.pinggy-free.link",
-    "https://12d998181183c384-78-138-138-218.serveousercontent.com"
+    "https://wsyoa-78-138-138-218.run.pinggy-free.link"
   ],
-  "updated": "2027-01-01T16:18:15Z",
+  "updated": "2027-01-01T16:20:15Z",
   "source": "tunnels-watchdog"
 }
