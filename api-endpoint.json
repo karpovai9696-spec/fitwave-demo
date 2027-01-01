@@ -1,8 +1,9 @@
 {
   "base": "https://vjedo-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://vjedo-78-138-138-218.run.pinggy-free.link"
+    "https://vjedo-78-138-138-218.run.pinggy-free.link",
+    "https://528e5d0ce25893ea-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-01T14:22:14Z",
+  "updated": "2027-01-01T14:24:22Z",
   "source": "tunnels-watchdog"
 }
