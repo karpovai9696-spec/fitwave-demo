@@ -1,9 +1,8 @@
 {
   "base": "https://ilbil-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://ilbil-78-138-138-218.free.pinggy.net",
-    "https://1efa25fc004da97c-78-138-138-218.serveousercontent.com"
+    "https://ilbil-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2027-01-01T19:14:14Z",
+  "updated": "2027-01-01T19:16:14Z",
   "source": "tunnels-watchdog"
 }
