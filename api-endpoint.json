@@ -1,8 +1,9 @@
 {
-  "base": "https://6eedc734cd8f45b8-78-138-138-218.serveousercontent.com",
+  "base": "https://wfcqs-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://6eedc734cd8f45b8-78-138-138-218.serveousercontent.com"
+    "https://wfcqs-78-138-138-218.free.pinggy.net",
+    "https://9524ce61c697e819-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-02T12:50:22Z",
+  "updated": "2027-01-02T12:52:31Z",
   "source": "tunnels-watchdog"
 }
