@@ -1,8 +1,9 @@
 {
   "base": "https://vicoh-78-138-138-218.run.pinggy-free.link",
   "bases": [
-    "https://vicoh-78-138-138-218.run.pinggy-free.link"
+    "https://vicoh-78-138-138-218.run.pinggy-free.link",
+    "https://c01863accd77fbc5-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-02T19:08:14Z",
+  "updated": "2027-01-02T19:10:22Z",
   "source": "tunnels-watchdog"
 }
