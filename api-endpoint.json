@@ -1,8 +1,9 @@
 {
   "base": "https://rpvsm-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rpvsm-78-138-138-218.free.pinggy.net"
+    "https://rpvsm-78-138-138-218.free.pinggy.net",
+    "https://bc9433532579c065-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-02T09:04:14Z",
+  "updated": "2027-01-02T09:06:22Z",
   "source": "tunnels-watchdog"
 }
