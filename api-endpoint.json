@@ -1,8 +1,9 @@
 {
   "base": "https://zyrvo-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://zyrvo-78-138-138-218.free.pinggy.net"
+    "https://zyrvo-78-138-138-218.free.pinggy.net",
+    "https://4b3c7795d516cf20-78-138-138-218.serveousercontent.com"
   ],
-  "updated": "2027-01-02T14:44:14Z",
+  "updated": "2027-01-02T14:46:24Z",
   "source": "tunnels-watchdog"
 }
