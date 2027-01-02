@@ -1,9 +1,8 @@
 {
   "base": "https://rohov-78-138-138-218.free.pinggy.net",
   "bases": [
-    "https://rohov-78-138-138-218.free.pinggy.net",
-    "https://0faeb064561c9073-78-138-138-218.serveousercontent.com"
+    "https://rohov-78-138-138-218.free.pinggy.net"
   ],
-  "updated": "2027-01-02T18:44:14Z",
+  "updated": "2027-01-02T18:46:15Z",
   "source": "tunnels-watchdog"
 }
